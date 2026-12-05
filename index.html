@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1b1017">
+  <meta name="description" content="A little birthday journal made for Sreshtha.">
+  <title>For Sreshtha | A Birthday Journal</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600;700&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div class="paper-grain" aria-hidden="true"></div>
+
+  <!-- JOURNAL COVER -->
+  <section id="entry" class="entry-page">
+    <div class="cover-decoration decoration-one" aria-hidden="true">✿</div>
+    <div class="cover-decoration decoration-two" aria-hidden="true">❀</div>
+
+    <div class="cover-card">
+      <p class="eyebrow">A LITTLE SOMETHING, KEPT WITH CARE</p>
+      <div class="cover-stamp">PRIVATE<br>EDITION</div>
+
+      <div class="cover-illustration" aria-hidden="true">
+        <div class="cake">
+          <div class="candle"><span class="flame"></span></div>
+          <div class="cake-top"></div>
+          <div class="cake-middle"></div>
+          <div class="cake-bottom"></div>
+          <div class="cake-plate"></div>
+        </div>
+      </div>
+
+      <h1 class="cover-title">A journal for someone.</h1>
+      <p class="cover-subtitle">Some things deserve to be kept.</p>
+      <p class="cover-date">06 · 12 · A little December surprise</p>
+      <button id="openJournal" class="primary-button" type="button">
+        Open the journal <span aria-hidden="true">→</span>
+      </button>
+      <p class="cover-footnote">Psst. It's yours.</p>
+    </div>
+  </section>
+
+  <!-- MAIN JOURNAL: revealed by journal.js -->
+  <main id="journal" class="journal hidden">
+    <header class="journal-header">
+      <a href="#birthday" class="journal-brand">The Sreshtha Journal</a>
+      <button id="menuToggle" class="menu-toggle" type="button" aria-label="Open chapter index" aria-expanded="false">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav id="chapterMenu" class="chapter-menu" aria-label="Chapter index">
+      <a href="#birthday">The Birthday</a>
+      <a href="#soundtrack">The Soundtrack</a>
+      <a href="#gallery">The Photographs</a>
+      <a href="#messages">The Screenshots</a>
+      <a href="#letter">The Letter</a>
+    </nav>
+
+    <!-- BIRTHDAY REVEAL -->
+    <section id="birthday" class="chapter birthday-page">
+      <div class="chapter-label">A VERY SPECIAL OCCASION · 06 DECEMBER</div>
+      <div class="birthday-layout">
+        <div class="birthday-copy">
+          <p class="handwritten">A big day for my sweetest friend ever...</p>
+          <h1>Happy Birthday,<br><em>Sreshtha.</em></h1>
+          <p class="body-copy">
+            For the stories we share, the crashouts, plenty of gossip,
+            and the songs that have somehow become part of our little
+            corner of the internet. Here's to you, and to all the
+            conversations that make an ordinary day better.
+          </p>
+          <p class="handwritten birthday-signoff">This one's yours.</p>
+          <a href="#soundtrack" class="text-link">First, a little music ↓</a>
+        </div>
+        <div class="birthday-photo">
+          <div class="photo-frame birthday-frame">
+            <img src="assets/images/image1.png" alt="A photograph of Sreshtha"
+                 onerror="this.style.display='none'; this.parentElement.classList.add('photo-placeholder');">
+            <span class="photo-placeholder-text">A little space for you</span>
+            <span class="photo-caption">My birthday girl ♡</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SOUNDTRACK COMES BEFORE THE PHOTO GALLERY -->
+    <section id="soundtrack" class="chapter soundtrack-page">
+      <div class="chapter-heading">
+        <p class="chapter-label">CHAPTER I · THE SOUNDTRACK</p>
+        <h2>Songs that sound <em>like you.</em></h2>
+        <p class="section-intro">Because sometimes, a melody says it better.</p>
+      </div>
+      <div class="music-intro">
+        <p class="handwritten">A few songs, a few feelings.</p>
+        <p>From old melodies to songs that make absolutely no attempt to hide their emotions. A little collection of music that you adore.</p>
+      </div>
+
+      <div class="song-list">
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/01-preme-pora-baron.jpg" alt="Preme Pora Baron artwork"><span class="track-number">01</span><span class="track-sticker">the opening page</span></div>
+          <div class="track-details"><div><span class="track-category">A LITTLE BEGINNING</span><h3>Preme Pora Baron</h3><p>Lagnajita Chakraborty</p></div><button class="play-button" type="button" aria-label="Play Preme Pora Baron">▶</button></div>
+          <audio preload="metadata" src="assets/audio/01-preme-pora-baron.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Preme Pora Baron progress"><span class="duration">--:--</span></div>
+          <p class="track-note">Somewhere, every story needs a beginning.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/02-tu-jaane-na.jpg" alt="Tu Jaane Na artwork"><span class="track-number">02</span><span class="track-sticker">the unsaid things</span></div>
+          <div class="track-details"><div><span class="track-category">UNSPOKEN THOUGHTS</span><h3>Tu Jaane Na</h3><p>Atif Aslam</p></div><button class="play-button" type="button" aria-label="Play Tu Jaane Na">▶</button></div>
+          <audio preload="metadata" src="assets/audio/02-tu-jaane-na.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Tu Jaane Na progress"><span class="duration">--:--</span></div>
+          <p class="track-note">For all the things that don't quite make it into words.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/03-aarzu.jpg" alt="Aarzu artwork"><span class="track-number">03</span><span class="track-sticker">a little yearning</span></div>
+          <div class="track-details"><div><span class="track-category">THE LONGING</span><h3>Aarzu</h3><p>Asim Azhar</p></div><button class="play-button" type="button" aria-label="Play Aarzu">▶</button></div>
+          <audio preload="metadata" src="assets/audio/03-aarzu.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Aarzu progress"><span class="duration">--:--</span></div>
+          <p class="track-note">A little wish, tucked between the pages.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/04-naina-morey.jpg" alt="Naina Morey artwork"><span class="track-number">04</span><span class="track-sticker">softly, always</span></div>
+          <div class="track-details"><div><span class="track-category">THE POETIC PAUSE</span><h3>Naina Morey</h3><p>Somlata Acharyya Chowdhury</p></div><button class="play-button" type="button" aria-label="Play Naina Morey">▶</button></div>
+          <audio preload="metadata" src="assets/audio/04-naina-morey.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Naina Morey progress"><span class="duration">--:--</span></div>
+          <p class="track-note">Some melodies feel like a page written in the margins.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/05-chaudavin-ki-raat.jpg" alt="Kal Chaudahvin Ki Raat Thi artwork"><span class="track-number">05</span><span class="track-sticker">an old favourite</span></div>
+          <div class="track-details"><div><span class="track-category">THE GHAZAL</span><h3>Kal Chaudahvin Ki Raat Thi</h3><p>Jagjit Singh</p></div><button class="play-button" type="button" aria-label="Play Kal Chaudahvin Ki Raat Thi">▶</button></div>
+          <audio preload="metadata" src="assets/audio/05-chaudavin-ki-raat.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Kal Chaudahvin Ki Raat Thi progress"><span class="duration">--:--</span></div>
+          <p class="track-note">A little old-world magic, because why not?</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/06-hoshwalon-ko-khabar-kya.jpg" alt="Hoshwalon Ko Khabar Kya artwork"><span class="track-number">06</span><span class="track-sticker">take your time</span></div>
+          <div class="track-details"><div><span class="track-category">THE REFLECTION</span><h3>Hoshwalon Ko Khabar Kya</h3><p>Jagjit Singh</p></div><button class="play-button" type="button" aria-label="Play Hoshwalon Ko Khabar Kya">▶</button></div>
+          <audio preload="metadata" src="assets/audio/06-hoshwalon-ko-khabar-kya.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Hoshwalon Ko Khabar Kya progress"><span class="duration">--:--</span></div>
+          <p class="track-note">For the quieter corners of the day.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/07-ranjheya-ve.jpg" alt="Ranjheya Ve artwork"><span class="track-number">07</span><span class="track-sticker">a little intensity</span></div>
+          <div class="track-details"><div><span class="track-category">THE HEART OF IT</span><h3>Ranjheya Ve</h3><p>Zain Zohaib</p></div><button class="play-button" type="button" aria-label="Play Ranjheya Ve">▶</button></div>
+          <audio preload="metadata" src="assets/audio/07-ranjheya-ve.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Ranjheya Ve progress"><span class="duration">--:--</span></div>
+          <p class="track-note">Some feelings refuse to be quiet.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/08-tu-thodi-der.jpg" alt="Tu Thodi Der Aur Theher Jaa artwork"><span class="track-number">08</span><span class="track-sticker">one more moment</span></div>
+          <div class="track-details"><div><span class="track-category">THE LITTLE WISH</span><h3>Tu Thodi Der Aur Theher Jaa</h3><p>Shreya Ghoshal</p></div><button class="play-button" type="button" aria-label="Play Tu Thodi Der Aur Theher Jaa">▶</button></div>
+          <audio preload="metadata" src="assets/audio/08-tu-thodi-der.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Tu Thodi Der Aur Theher Jaa progress"><span class="duration">--:--</span></div>
+          <p class="track-note">If only some moments came with a pause button.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/09-barbaad.jpg" alt="Barbaad artwork"><span class="track-number">09</span><span class="track-sticker">the dramatic chapter</span></div>
+          <div class="track-details"><div><span class="track-category">THE EMOTIONAL PEAK</span><h3>Barbaad</h3><p>Jubin Nautiyal</p></div><button class="play-button" type="button" aria-label="Play Barbaad">▶</button></div>
+          <audio preload="metadata" src="assets/audio/09-barbaad.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Barbaad progress"><span class="duration">--:--</span></div>
+          <p class="track-note">Every playlist needs one dramatic chapter.</p>
+        </article>
+
+        <article class="music-player">
+          <div class="track-banner"><img src="assets/icons/10-ranjhaana.jpg" alt="Ranjhaana artwork"><span class="track-number">10</span><span class="track-sticker">the closing scene</span></div>
+          <div class="track-details"><div><span class="track-category">ROLL THE CREDITS</span><h3>Ranjhaana</h3><p>Arijit Singh</p></div><button class="play-button" type="button" aria-label="Play Ranjhaana">▶</button></div>
+          <audio preload="metadata" src="assets/audio/10-ranjhaana.mp3"></audio>
+          <div class="track-progress"><span class="current-time">0:00</span><input class="progress-slider" type="range" min="0" max="100" value="0" step="0.1" disabled aria-label="Ranjhaana progress"><span class="duration">--:--</span></div>
+          <p class="track-note">And that's where this little collection ends. ♡</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- PHOTOGRAPH GALLERY -->
+    <section id="gallery" class="chapter gallery-page">
+      <div class="chapter-heading">
+        <p class="chapter-label">CHAPTER II · THE PORTRAITS</p>
+        <h2>Snaps of <em>a rather distinguished persona.</em></h2>
+        <p class="section-intro">Little glimpses of someone who is rather difficult to put into words.</p>
+      </div>
+
+      <div id="galleryGroups" class="gallery-groups">
+        <div class="gallery-intro-note"><span>little pieces of you</span><span class="scribble">✳ got the pics saved, obviously</span></div>
+        <div class="photo-wall">
+          <figure class="memory-photo rotate-a"><button class="photo-cutout" type="button" data-image="image1.png" data-caption="A little bit of Sreshtha."><img src="assets/images/image1.png" alt="Sreshtha, photograph 1"></button><figcaption>the face card ♡</figcaption></figure>
+          <figure class="memory-photo rotate-b"><button class="photo-cutout" type="button" data-image="image2.png" data-caption="A moment worth keeping."><img src="assets/images/image2.png" alt="Sreshtha, photograph 2"></button><figcaption>pretty, as usual</figcaption></figure>
+          <figure class="memory-photo rotate-c"><button class="photo-cutout" type="button" data-image="image3.png" data-caption="One for the collection."><img src="assets/images/image3.png" alt="Sreshtha, photograph 3"></button><figcaption>one of my favourites</figcaption></figure>
+          <figure class="memory-photo rotate-d"><button class="photo-cutout" type="button" data-image="image4.png" data-caption="A little frame of you."><img src="assets/images/image4.png" alt="Sreshtha, photograph 4"></button><figcaption>this one's adorable</figcaption></figure>
+          <figure class="memory-photo rotate-b"><button class="photo-cutout" type="button" data-image="image5.png" data-caption="Another little memory."><img src="assets/images/image5.png" alt="Sreshtha, photograph 5"></button><figcaption>main character energy</figcaption></figure>
+          <figure class="memory-photo rotate-c"><button class="photo-cutout" type="button" data-image="image6.png" data-caption="A photograph worth saving."><img src="assets/images/image6.png" alt="Sreshtha, photograph 6"></button><figcaption>the softest frame</figcaption></figure>
+          <figure class="memory-photo rotate-a"><button class="photo-cutout" type="button" data-image="image7.png" data-caption="A moment in time."><img src="assets/images/image7.png" alt="Sreshtha, photograph 7"></button><figcaption>very much you</figcaption></figure>
+          <figure class="memory-photo rotate-d"><button class="photo-cutout" type="button" data-image="image8.png" data-caption="Just because."><img src="assets/images/image8.png" alt="Sreshtha, photograph 8"></button><figcaption>this had to be here</figcaption></figure>
+          <figure class="memory-photo rotate-c"><button class="photo-cutout" type="button" data-image="image9.png" data-caption="A little piece of the journal."><img src="assets/images/image9.png" alt="Sreshtha, photograph 9"></button><figcaption>saving this one</figcaption></figure>
+          <figure class="memory-photo rotate-a"><button class="photo-cutout" type="button" data-image="image10.png" data-caption="A photograph worth keeping."><img src="assets/images/image10.png" alt="Sreshtha, photograph 10"></button><figcaption>certified cutie</figcaption></figure>
+          <figure class="memory-photo rotate-d"><button class="photo-cutout" type="button" data-image="image11.png" data-caption="Another page, another picture."><img src="assets/images/image11.png" alt="Sreshtha, photograph 11"></button><figcaption>no further explanation</figcaption></figure>
+          <figure class="memory-photo rotate-b"><button class="photo-cutout" type="button" data-image="image12.png" data-caption="A little moment."><img src="assets/images/image12.png" alt="Sreshtha, photograph 12"></button><figcaption>kept with care</figcaption></figure>
+        </div>
+        <div class="chopped-wall">
+          <figure class="memory-photo rotate-a"><button class="photo-cutout" type="button" data-image="image13.png" data-caption="Extremely chopped, but cute."><img src="assets/images/image13.png" alt="Extremely chopped but cute photograph 13"></button><figcaption>extremely chopped but cute</figcaption></figure>
+          <figure class="memory-photo rotate-d"><button class="photo-cutout" type="button" data-image="image14.png" data-caption="Extremely chopped, but cute."><img src="assets/images/image14.png" alt="Extremely chopped but cute photograph 14"></button><figcaption>extremely chopped but cute</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- CHAT SCREENSHOTS: rename your files screenshot1.png, screenshot2.png, etc. -->
+    
+
+<section id="messages" class="chapter screenshots-page">
+  <div class="chapter-heading">
+    <p class="chapter-label">CHAPTER III · LITTLE CONVERSATIONS</p>
+    <h2>Things we <em>said.</em></h2>
+  </div>
+
+  <div class="screenshot-wall">
+
+  <figure class="screenshot-note">
+    <div class="screenshot-image">
+      <img src="assets/screenshots/shot-2.png"
+           alt="A saved conversation">
+    </div>
+    <figcaption>You were definitely soo delulu atp</figcaption>
+  </figure>
+
+  <figure class="screenshot-note">
+    <div class="screenshot-image">
+      <img src="assets/screenshots/shot-3.png"
+           alt="My first official assignment">
+    </div>
+    <figcaption>My first official assignment ;)</figcaption>
+  </figure>
+
+  <figure class="screenshot-note">
+    <div class="screenshot-image">
+      <img src="assets/screenshots/shot-1.png"
+           alt="A voice note conversation">
+    </div>
+    <figcaption>Cringe secret... I love when you voice note.</figcaption>
+  </figure>
+
+</div>
+</section>
+
+
+
+    <!-- FINAL LETTER -->
+    <section id="letter" class="chapter letter-page">
+      <div class="chapter-heading">
+        <p class="chapter-label">THE LAST PAGE · A LITTLE LETTER</p>
+        <h2>Something, <em>just for you.</em></h2>
+        <p class="section-intro">Some things are better written than said.</p>
+      </div>
+
+      <div class="letter-scene">
+        <div class="flower flower-left" aria-hidden="true">✿</div>
+        <div class="flower flower-right" aria-hidden="true">❀</div>
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div>
+          <div class="letter-paper"><p class="handwritten">Dear Sreshtha,</p><p>A little letter for your birthday...</p></div>
+          <div class="envelope-front"></div>
+          <div class="envelope-flap"></div>
+          <div class="envelope-seal">S</div>
+        </div>
+        <button id="openEnvelope" class="primary-button envelope-button" type="button">Open your letter ♡</button>
+      </div>
+
+      <article id="letterContent" class="letter-content hidden">
+        <div class="letter-inner">
+          <p class="handwritten">6 December</p>
+          <h3>Dear Sreshtha,</h3>
+          <p>Happy birthday!</p>
+          <p>I hope this year brings you more music, more reasons to smile, more lovely little moments, and fewer things to overthink. Though I suspect that last one may be an ambitious request.</p>
+          <p>I hope you know that you don't have to have everything figured out all the time. I admire how you keep going, how you manage to meet all ends, and how much of yourself you continue to give to the people and things that matter to you.</p>
+          <p>And I want you to know something else: I wouldn't leave this friendship over something trivial. People can be inconsistent, conversations can go quiet, and life can get complicated. That doesn't make the friendship disposable.</p>
+          <p>Thank you for the reels, the gossip, the songs, and the voice messages. Thank you for being someone whose day I genuinely like hearing about.</p>
+          <p>Have a wonderful birthday. You deserve a year that is kinder to you.</p>
+          <p>P.S: I wanna give you a nickname. Tell me what you want it to be!</p>
+          <p class="handwritten letter-ending">With affection,<br>Detective Patra.</p>
+        </div>
+      </article>
+    </section>
+
+    <footer class="closing-page">
+      <div class="closing-flower" aria-hidden="true">✿</div>
+      <p class="handwritten">And that's another page.</p>
+      <h2>Here's to you,<br><em>Sreshtha.</em></h2>
+      <p>More songs. More stories. More everything.</p>
+      <span class="closing-credit">Made with affection · 06.12</span>
+    </footer>
+  </main>
+
+  <script src="js/journal.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/music.js"></script>
+  <script src="js/envelope.js"></script>
+</body>
+</html>

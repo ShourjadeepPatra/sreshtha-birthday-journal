@@ -1,0 +1,76 @@
+
+@keyframes flicker {
+  from {
+    transform: rotate(-5deg) scale(0.95);
+    opacity: 0.85;
+  }
+  to {
+    transform: rotate(5deg) scale(1.08);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-9px);
+  }
+}
+
+@keyframes candleOut {
+  to {
+    opacity: 0;
+    transform: scale(0.2) translateY(-15px);
+  }
+}
+
+@keyframes pageReveal {
+  from {
+    opacity: 0;
+    transform: perspective(1000px) rotateY(-8deg);
+  }
+  to {
+    opacity: 1;
+    transform: perspective(1000px) rotateY(0);
+  }
+}
+
+.entry-page.leaving {
+  animation: fadeIn 0.8s ease reverse forwards;
+}
+
+.journal.revealing {
+  animation: pageReveal 1s ease both;
+}
+
+.flower {
+  animation: float 4s ease-in-out infinite;
+}
+
+.photo-card {
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
